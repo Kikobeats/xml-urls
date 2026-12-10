@@ -32,7 +32,7 @@
   "dependencies": {
     "@metascraper/helpers": "5",
     "cheerio": "~1.2.0",
-    "html-get": "~2.28.0",
+    "html-get": "~2.30.2",
     "matcher": "~7.0.0"
   },
   "devDependencies": {
