@@ -32,7 +32,7 @@
   "dependencies": {
     "@metascraper/helpers": "7",
     "cheerio": "~1.2.0",
-    "html-get": "~2.32.0",
+    "html-get": "~3.0.1",
     "matcher": "~7.0.0"
   },
   "devDependencies": {
@@ -50,7 +50,7 @@
     "standard-version": "latest"
   },
   "engines": {
-    "node": ">= 6"
+    "node": ">= 24"
   },
   "files": [
     "index.js"
