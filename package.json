@@ -30,7 +30,7 @@
     "xml"
   ],
   "dependencies": {
-    "@metascraper/helpers": "6",
+    "@metascraper/helpers": "7",
     "cheerio": "~1.2.0",
     "html-get": "~2.32.0",
     "matcher": "~7.0.0"
