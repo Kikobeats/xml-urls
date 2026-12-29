@@ -8,7 +8,9 @@ const FIXTURES_DIRECTORY = path.join(__dirname, '..', 'fixtures')
 
 const createServer = () =>
   new Promise(resolve => {
+    const requests = []
     const server = http.createServer(async (req, res) => {
+      requests.push({ url: req.url, headers: req.headers })
       const origin = `http://${req.headers.host}`
       const { pathname } = new URL(req.url, origin)
 
@@ -31,7 +33,7 @@ const createServer = () =>
       })
 
     server.listen(0, '127.0.0.1', () =>
-      resolve({ url: `http://127.0.0.1:${server.address().port}`, close })
+      resolve({ url: `http://127.0.0.1:${server.address().port}`, requests, close })
     )
   })
 
