@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## 3.0.0 (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* forwarded `gotOpts` follows got 16 (`lookup` is now
+`dnsLookup`, `hooks.beforeRetry` receives `(error, retryCount)`).
+Requires Node.js >= 24.
+
+* test: remove redundant options.all branch in dnsLookup
+
+### Features
+
+* upgrade html-get to 3 ([#166](https://github.com/Kikobeats/xml-urls/issues/166)) ([e5a616a](https://github.com/Kikobeats/xml-urls/commit/e5a616a5ebe995b38850c5ffaaed7b56865d670d))
+
 ### 2.2.8 (2026-12-29)
 
 ### 2.2.7 (2026-12-25)
