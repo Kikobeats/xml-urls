@@ -52,11 +52,8 @@ test('forwards got 16 gotOpts to html-get', async t => {
 
   const { port } = new URL(server.url)
   const lookedUpHosts = []
-  const dnsLookup = (hostname, options, callback) => {
+  const dnsLookup = (hostname, _options, callback) => {
     lookedUpHosts.push(hostname)
-    if (options && options.all) {
-      return callback(null, [{ address: '127.0.0.1', family: 4 }])
-    }
     callback(null, '127.0.0.1', 4)
   }
 
